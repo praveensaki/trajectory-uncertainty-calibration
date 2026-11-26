@@ -1,0 +1,1601 @@
+{
+  "config": {
+    "target_coverage": 0.9,
+    "horizons_s": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "n_train": 27972,
+    "n_cal": 9324,
+    "n_test": {
+      "nominal": 9324,
+      "dense_stop_go": 15540,
+      "sensor_noise": 15540
+    },
+    "episodes": {
+      "nominal": 60,
+      "shifted_each": 20
+    },
+    "seed": 7
+  },
+  "domain_labels": {
+    "nominal": "Nominal (in-distribution)",
+    "dense_stop_go": "Shift: dense stop-and-go",
+    "sensor_noise": "Shift: sensor noise"
+  },
+  "rows": [
+    {
+      "horizon": 1.0,
+      "method": "Ensemble (epistemic)",
+      "domain": "nominal",
+      "coverage": 0.28635778635778636,
+      "mean_width": 0.04625323354827904,
+      "interval_score": 0.6697676799406767,
+      "width_error_spearman": 0.011547243767435465
+    },
+    {
+      "horizon": 1.0,
+      "method": "Quantile regression",
+      "domain": "nominal",
+      "coverage": 0.8463105963105964,
+      "mean_width": 0.25925064469146264,
+      "interval_score": 0.38779887882766606,
+      "width_error_spearman": 0.11692235640298015
+    },
+    {
+      "horizon": 1.0,
+      "method": "Split conformal",
+      "domain": "nominal",
+      "coverage": 0.8933933933933934,
+      "mean_width": 0.2042959190877353,
+      "interval_score": 0.26153087190728724,
+      "width_error_spearman": 0.0
+    },
+    {
+      "horizon": 1.0,
+      "method": "Conformalized QR",
+      "domain": "nominal",
+      "coverage": 0.8908193908193908,
+      "mean_width": 0.2895969177301734,
+      "interval_score": 0.3786611215516619,
+      "width_error_spearman": 0.11692235640298015
+    },
+    {
+      "horizon": 1.0,
+      "method": "Ensemble (epistemic)",
+      "domain": "dense_stop_go",
+      "coverage": 0.5498069498069498,
+      "mean_width": 0.21083808374953322,
+      "interval_score": 0.8858037096819874,
+      "width_error_spearman": 0.034880828658800205
+    },
+    {
+      "horizon": 1.0,
+      "method": "Quantile regression",
+      "domain": "dense_stop_go",
+      "coverage": 0.4839124839124839,
+      "mean_width": 0.32621907667044675,
+      "interval_score": 1.8112250071289924,
+      "width_error_spearman": 0.1462494348227835
+    },
+    {
+      "horizon": 1.0,
+      "method": "Split conformal",
+      "domain": "dense_stop_go",
+      "coverage": 0.5806306306306306,
+      "mean_width": 0.2042959190877353,
+      "interval_score": 0.8075545085068475,
+      "width_error_spearman": 0.0
+    },
+    {
+      "horizon": 1.0,
+      "method": "Conformalized QR",
+      "domain": "dense_stop_go",
+      "coverage": 0.5231016731016731,
+      "mean_width": 0.35656534970915743,
+      "interval_score": 1.6910503906294931,
+      "width_error_spearman": 0.1462494348227835
+    },
+    {
+      "horizon": 1.0,
+      "method": "Ensemble (epistemic)",
+      "domain": "sensor_noise",
+      "coverage": 0.17786357786357787,
+      "mean_width": 0.5989559234664712,
+      "interval_score": 14.567925532152879,
+      "width_error_spearman": 0.14588725950752748
+    },
+    {
+      "horizon": 1.0,
+      "method": "Quantile regression",
+      "domain": "sensor_noise",
+      "coverage": 0.16460746460746462,
+      "mean_width": 0.3709830153161272,
+      "interval_score": 9.851141552097728,
+      "width_error_spearman": 0.2713141381985087
+    },
+    {
+      "horizon": 1.0,
+      "method": "Split conformal",
+      "domain": "sensor_noise",
+      "coverage": 0.06653796653796654,
+      "mean_width": 0.2042959190877353,
+      "interval_score": 17.560072834153843,
+      "width_error_spearman": 0.0
+    },
+    {
+      "horizon": 1.0,
+      "method": "Conformalized QR",
+      "domain": "sensor_noise",
+      "coverage": 0.17915057915057914,
+      "mean_width": 0.401329288354838,
+      "interval_score": 9.63021224555826,
+      "width_error_spearman": 0.2713141381985087
+    },
+    {
+      "horizon": 2.0,
+      "method": "Ensemble (epistemic)",
+      "domain": "nominal",
+      "coverage": 0.265980265980266,
+      "mean_width": 0.17727514686481358,
+      "interval_score": 2.7753803716193075,
+      "width_error_spearman": 0.003952629209489136
+    },
+    {
+      "horizon": 2.0,
+      "method": "Quantile regression",
+      "domain": "nominal",
+      "coverage": 0.8481338481338482,
+      "mean_width": 0.9899953500831054,
+      "interval_score": 1.4937041857990514,
+      "width_error_spearman": 0.11814173564008443
+    },
+    {
+      "horizon": 2.0,
+      "method": "Split conformal",
+      "domain": "nominal",
+      "coverage": 0.88996138996139,
+      "mean_width": 0.8230396248952259,
+      "interval_score": 1.062837497838295,
+      "width_error_spearman": 0.0
+    },
+    {
+      "horizon": 2.0,
+      "method": "Conformalized QR",
+      "domain": "nominal",
+      "coverage": 0.8925353925353925,
+      "mean_width": 1.111672274128678,
+      "interval_score": 1.458863976878784,
+      "width_error_spearman": 0.11814173564008443
+    },
+    {
+      "horizon": 2.0,
+      "method": "Ensemble (epistemic)",
+      "domain": "dense_stop_go",
+      "coverage": 0.3637065637065637,
+      "mean_width": 0.6208495401722832,
+      "interval_score": 5.422411193565567,
+      "width_error_spearman": 0.13052750371381733
+    },
+    {
+      "horizon": 2.0,
+      "method": "Quantile regression",
+      "domain": "dense_stop_go",
+      "coverage": 0.4466537966537967,
+      "mean_width": 1.230300015150757,
+      "interval_score": 7.488359790562526,
+      "width_error_spearman": 0.21259029623461556
+    },
+    {
+      "horizon": 2.0,
+      "method": "Split conformal",
+      "domain": "dense_stop_go",
+      "coverage": 0.5124839124839125,
+      "mean_width": 0.8230396248952261,
+      "interval_score": 4.244500010163473,
+      "width_error_spearman": 0.0
+    },
+    {
+      "horizon": 2.0,
+      "method": "Conformalized QR",
+      "domain": "dense_stop_go",
+      "coverage": 0.4891248391248391,
+      "mean_width": 1.3519769391963299,
+      "interval_score": 6.963765241864738,
+      "width_error_spearman": 0.21259029623461556
+    },
+    {
+      "horizon": 2.0,
+      "method": "Ensemble (epistemic)",
+      "domain": "sensor_noise",
+      "coverage": 0.23455598455598456,
+      "mean_width": 1.9529553610368144,
+      "interval_score": 30.164339803836967,
+      "width_error_spearman": 0.22526386411194677
+    },
+    {
+      "horizon": 2.0,
+      "method": "Quantile regression",
+      "domain": "sensor_noise",
+      "coverage": 0.3312741312741313,
+      "mean_width": 1.3503792351172883,
+      "interval_score": 14.608909815229067,
+      "width_error_spearman": 0.16866514650514414
+    },
+    {
+      "horizon": 2.0,
+      "method": "Split conformal",
+      "domain": "sensor_noise",
+      "coverage": 0.10971685971685971,
+      "mean_width": 0.8230396248952261,
+      "interval_score": 38.17989347960557,
+      "width_error_spearman": 0.0
+    },
+    {
+      "horizon": 2.0,
+      "method": "Conformalized QR",
+      "domain": "sensor_noise",
+      "coverage": 0.3608108108108108,
+      "mean_width": 1.472056159162861,
+      "interval_score": 13.935147713020196,
+      "width_error_spearman": 0.16866514650514414
+    },
+    {
+      "horizon": 3.0,
+      "method": "Ensemble (epistemic)",
+      "domain": "nominal",
+      "coverage": 0.2350922350922351,
+      "mean_width": 0.3378847888969888,
+      "interval_score": 6.523483833830087,
+      "width_error_spearman": 0.02335773542849703
+    },
+    {
+      "horizon": 3.0,
+      "method": "Quantile regression",
+      "domain": "nominal",
+      "coverage": 0.8468468468468469,
+      "mean_width": 2.139222902560448,
+      "interval_score": 3.2854743438548284,
+      "width_error_spearman": 0.10031538001070012
+    },
+    {
+      "horizon": 3.0,
+      "method": "Split conformal",
+      "domain": "nominal",
+      "coverage": 0.882024882024882,
+      "mean_width": 1.7914267807529036,
+      "interval_score": 2.3934889977512364,
+      "width_error_spearman": 0.0
+    },
+    {
+      "horizon": 3.0,
+      "method": "Conformalized QR",
+      "domain": "nominal",
+      "coverage": 0.8866366366366366,
+      "mean_width": 2.383617330366744,
+      "interval_score": 3.2077633844092377,
+      "width_error_spearman": 0.10031538001070012
+    },
+    {
+      "horizon": 3.0,
+      "method": "Ensemble (epistemic)",
+      "domain": "dense_stop_go",
+      "coverage": 0.31036036036036035,
+      "mean_width": 1.1514343213700824,
+      "interval_score": 13.807101119650493,
+      "width_error_spearman": 0.09850428144603503
+    },
+    {
+      "horizon": 3.0,
+      "method": "Quantile regression",
+      "domain": "dense_stop_go",
+      "coverage": 0.41454311454311454,
+      "mean_width": 2.47760698871878,
+      "interval_score": 17.276571209886395,
+      "width_error_spearman": 0.2558952907900027
+    },
+    {
+      "horizon": 3.0,
+      "method": "Split conformal",
+      "domain": "dense_stop_go",
+      "coverage": 0.48436293436293437,
+      "mean_width": 1.7914267807529038,
+      "interval_score": 10.403945003568841,
+      "width_error_spearman": 0.0
+    },
+    {
+      "horizon": 3.0,
+      "method": "Conformalized QR",
+      "domain": "dense_stop_go",
+      "coverage": 0.45707850707850706,
+      "mean_width": 2.722001416525076,
+      "interval_score": 16.14444481036523,
+      "width_error_spearman": 0.2558952907900027
+    },
+    {
+      "horizon": 3.0,
+      "method": "Ensemble (epistemic)",
+      "domain": "sensor_noise",
+      "coverage": 0.2891891891891892,
+      "mean_width": 3.524423259353304,
+      "interval_score": 45.23028490329399,
+      "width_error_spearman": 0.08996460312064049
+    },
+    {
+      "horizon": 3.0,
+      "method": "Quantile regression",
+      "domain": "sensor_noise",
+      "coverage": 0.481981981981982,
+      "mean_width": 2.883131924262077,
+      "interval_score": 16.936138081514486,
+      "width_error_spearman": 0.06447846068633126
+    },
+    {
+      "horizon": 3.0,
+      "method": "Split conformal",
+      "domain": "sensor_noise",
+      "coverage": 0.15842985842985843,
+      "mean_width": 1.7914267807529038,
+      "interval_score": 55.93407026912894,
+      "width_error_spearman": 0.0
+    },
+    {
+      "horizon": 3.0,
+      "method": "Conformalized QR",
+      "domain": "sensor_noise",
+      "coverage": 0.5168597168597169,
+      "mean_width": 3.1275263520683727,
+      "interval_score": 15.957966153763598,
+      "width_error_spearman": 0.06447846068633126
+    }
+  ],
+  "curves": [
+    {
+      "horizon": 1.0,
+      "method": "Ensemble (epistemic)",
+      "domain": "nominal",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.12001287001287002
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.14821964821964823
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.18243243243243243
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.22565422565422566
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.28635778635778636
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.3310810810810811
+        }
+      ]
+    },
+    {
+      "horizon": 1.0,
+      "method": "Quantile regression",
+      "domain": "nominal",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.4411196911196911
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.5357142857142857
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.6326683826683827
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.7335907335907336
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.8463105963105964
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.907979407979408
+        }
+      ]
+    },
+    {
+      "horizon": 1.0,
+      "method": "Split conformal",
+      "domain": "nominal",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.494959244959245
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.5858000858000858
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.6918704418704419
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.7957957957957958
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.8933933933933934
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.9428356928356928
+        }
+      ]
+    },
+    {
+      "horizon": 1.0,
+      "method": "Conformalized QR",
+      "domain": "nominal",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.4867009867009867
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.5804375804375804
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.6860789360789361
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.7875375375375375
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.8908193908193908
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.9391891891891891
+        }
+      ]
+    },
+    {
+      "horizon": 1.0,
+      "method": "Ensemble (epistemic)",
+      "domain": "dense_stop_go",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.2585585585585586
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.3166023166023166
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.3815958815958816
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.4534749034749035
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.5498069498069498
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.6229086229086229
+        }
+      ]
+    },
+    {
+      "horizon": 1.0,
+      "method": "Quantile regression",
+      "domain": "dense_stop_go",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.1815958815958816
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.2503217503217503
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.30064350064350065
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.3687258687258687
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.4839124839124839
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.5594594594594594
+        }
+      ]
+    },
+    {
+      "horizon": 1.0,
+      "method": "Split conformal",
+      "domain": "dense_stop_go",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.25952380952380955
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.3184684684684685
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.387001287001287
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.47065637065637067
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.5806306306306306
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.6615186615186616
+        }
+      ]
+    },
+    {
+      "horizon": 1.0,
+      "method": "Conformalized QR",
+      "domain": "dense_stop_go",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.19929214929214928
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.2712998712998713
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.3272844272844273
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.4055984555984556
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.5231016731016731
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.6005791505791506
+        }
+      ]
+    },
+    {
+      "horizon": 1.0,
+      "method": "Ensemble (epistemic)",
+      "domain": "sensor_noise",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.07335907335907337
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.09099099099099099
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.11216216216216217
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.1382882882882883
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.17786357786357787
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.21093951093951094
+        }
+      ]
+    },
+    {
+      "horizon": 1.0,
+      "method": "Quantile regression",
+      "domain": "sensor_noise",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.06364221364221365
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.08378378378378379
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.1045045045045045
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.13056628056628056
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.16460746460746462
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.19684684684684683
+        }
+      ]
+    },
+    {
+      "horizon": 1.0,
+      "method": "Split conformal",
+      "domain": "sensor_noise",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.02619047619047619
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.032432432432432434
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.04054054054054054
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.051866151866151865
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.06653796653796654
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.07805662805662805
+        }
+      ]
+    },
+    {
+      "horizon": 1.0,
+      "method": "Conformalized QR",
+      "domain": "sensor_noise",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.06891891891891892
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.08957528957528957
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.11492921492921493
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.14092664092664092
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.17915057915057914
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.21454311454311453
+        }
+      ]
+    },
+    {
+      "horizon": 2.0,
+      "method": "Ensemble (epistemic)",
+      "domain": "nominal",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.11465036465036466
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.14307164307164308
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.172994422994423
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.21128271128271128
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.265980265980266
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.3135993135993136
+        }
+      ]
+    },
+    {
+      "horizon": 2.0,
+      "method": "Quantile regression",
+      "domain": "nominal",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.4394036894036894
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.5367867867867868
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.6317031317031317
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.7336979836979837
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.8481338481338482
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.9067996567996568
+        }
+      ]
+    },
+    {
+      "horizon": 2.0,
+      "method": "Split conformal",
+      "domain": "nominal",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.4944229944229944
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.5922350922350922
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.68993993993994
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.7862505362505362
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.88996138996139
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.9459459459459459
+        }
+      ]
+    },
+    {
+      "horizon": 2.0,
+      "method": "Conformalized QR",
+      "domain": "nominal",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.477048477048477
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.5782925782925783
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.6857571857571858
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.7917202917202917
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.8925353925353925
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.9348991848991849
+        }
+      ]
+    },
+    {
+      "horizon": 2.0,
+      "method": "Ensemble (epistemic)",
+      "domain": "dense_stop_go",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.16248391248391247
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.19768339768339768
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.24047619047619048
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.2922136422136422
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.3637065637065637
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.42342342342342343
+        }
+      ]
+    },
+    {
+      "horizon": 2.0,
+      "method": "Quantile regression",
+      "domain": "dense_stop_go",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.16833976833976835
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.23037323037323038
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.2944015444015444
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.3770913770913771
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.4466537966537967
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.5412483912483913
+        }
+      ]
+    },
+    {
+      "horizon": 2.0,
+      "method": "Split conformal",
+      "domain": "dense_stop_go",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.2283140283140283
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.2756756756756757
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.33378378378378376
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.40939510939510937
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.5124839124839125
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.5929214929214929
+        }
+      ]
+    },
+    {
+      "horizon": 2.0,
+      "method": "Conformalized QR",
+      "domain": "dense_stop_go",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.18494208494208494
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.24987129987129988
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.3268983268983269
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.41287001287001285
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.4891248391248391
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.5864221364221365
+        }
+      ]
+    },
+    {
+      "horizon": 2.0,
+      "method": "Ensemble (epistemic)",
+      "domain": "sensor_noise",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.09575289575289575
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.11956241956241956
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.14684684684684685
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.18262548262548262
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.23455598455598456
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.2805662805662806
+        }
+      ]
+    },
+    {
+      "horizon": 2.0,
+      "method": "Quantile regression",
+      "domain": "sensor_noise",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.12857142857142856
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.1620978120978121
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.19916344916344916
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.2490990990990991
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.3312741312741313
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.3824324324324324
+        }
+      ]
+    },
+    {
+      "horizon": 2.0,
+      "method": "Split conformal",
+      "domain": "sensor_noise",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.044916344916344914
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.056692406692406695
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.0682110682110682
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.08455598455598455
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.10971685971685971
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.13391248391248392
+        }
+      ]
+    },
+    {
+      "horizon": 2.0,
+      "method": "Conformalized QR",
+      "domain": "sensor_noise",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.1375804375804376
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.1723938223938224
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.21724581724581724
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.2696911196911197
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.3608108108108108
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.414028314028314
+        }
+      ]
+    },
+    {
+      "horizon": 3.0,
+      "method": "Ensemble (epistemic)",
+      "domain": "nominal",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.09534534534534535
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.12022737022737023
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.14993564993564992
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.18747318747318747
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.2350922350922351
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.27380952380952384
+        }
+      ]
+    },
+    {
+      "horizon": 3.0,
+      "method": "Quantile regression",
+      "domain": "nominal",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.4424066924066924
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.5373230373230373
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.6352423852423852
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.7369154869154869
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.8468468468468469
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.9137709137709138
+        }
+      ]
+    },
+    {
+      "horizon": 3.0,
+      "method": "Split conformal",
+      "domain": "nominal",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.4864864864864865
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.5825825825825826
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.6885456885456885
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.7885027885027885
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.882024882024882
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.941012441012441
+        }
+      ]
+    },
+    {
+      "horizon": 3.0,
+      "method": "Conformalized QR",
+      "domain": "nominal",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.48316173316173316
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.579043329043329
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.6855426855426855
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.788073788073788
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.8866366366366366
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.933933933933934
+        }
+      ]
+    },
+    {
+      "horizon": 3.0,
+      "method": "Ensemble (epistemic)",
+      "domain": "dense_stop_go",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.13223938223938225
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.1628056628056628
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.20083655083655083
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.2465894465894466
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.31036036036036035
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.35965250965250967
+        }
+      ]
+    },
+    {
+      "horizon": 3.0,
+      "method": "Quantile regression",
+      "domain": "dense_stop_go",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.16788931788931788
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.18236808236808236
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.2837194337194337
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.34202059202059204
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.41454311454311454
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.4928571428571429
+        }
+      ]
+    },
+    {
+      "horizon": 3.0,
+      "method": "Split conformal",
+      "domain": "dense_stop_go",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.21274131274131275
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.2637065637065637
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.31814671814671813
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.3895109395109395
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.48436293436293437
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.5676962676962677
+        }
+      ]
+    },
+    {
+      "horizon": 3.0,
+      "method": "Conformalized QR",
+      "domain": "dense_stop_go",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.18487773487773487
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.20398970398970398
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.3122908622908623
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.3755469755469755
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.45707850707850706
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.525032175032175
+        }
+      ]
+    },
+    {
+      "horizon": 3.0,
+      "method": "Ensemble (epistemic)",
+      "domain": "sensor_noise",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.12477477477477478
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.15296010296010296
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.18745173745173746
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.22972972972972974
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.2891891891891892
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.33944658944658945
+        }
+      ]
+    },
+    {
+      "horizon": 3.0,
+      "method": "Quantile regression",
+      "domain": "sensor_noise",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.1967824967824968
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.24697554697554697
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.31254826254826257
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.3763835263835264
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.481981981981982
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.5672458172458172
+        }
+      ]
+    },
+    {
+      "horizon": 3.0,
+      "method": "Split conformal",
+      "domain": "sensor_noise",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.0682110682110682
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.08281853281853283
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.10244530244530245
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.125997425997426
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.15842985842985843
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.19272844272844272
+        }
+      ]
+    },
+    {
+      "horizon": 3.0,
+      "method": "Conformalized QR",
+      "domain": "sensor_noise",
+      "points": [
+        {
+          "nominal": 0.5,
+          "empirical": 0.21036036036036035
+        },
+        {
+          "nominal": 0.6,
+          "empirical": 0.2624839124839125
+        },
+        {
+          "nominal": 0.7,
+          "empirical": 0.3335907335907336
+        },
+        {
+          "nominal": 0.8,
+          "empirical": 0.40366795366795366
+        },
+        {
+          "nominal": 0.9,
+          "empirical": 0.5168597168597169
+        },
+        {
+          "nominal": 0.95,
+          "empirical": 0.5945302445302445
+        }
+      ]
+    }
+  ],
+  "ensemble_std": [
+    {
+      "horizon": 1.0,
+      "domain": "nominal",
+      "mean_std": 0.014059984666843441
+    },
+    {
+      "horizon": 1.0,
+      "domain": "dense_stop_go",
+      "mean_std": 0.06409022672135724
+    },
+    {
+      "horizon": 1.0,
+      "domain": "sensor_noise",
+      "mean_std": 0.18206967284273193
+    },
+    {
+      "horizon": 2.0,
+      "domain": "nominal",
+      "mean_std": 0.05388781833231283
+    },
+    {
+      "horizon": 2.0,
+      "domain": "dense_stop_go",
+      "mean_std": 0.18872485976850994
+    },
+    {
+      "horizon": 2.0,
+      "domain": "sensor_noise",
+      "mean_std": 0.5936562770805234
+    },
+    {
+      "horizon": 3.0,
+      "domain": "nominal",
+      "mean_std": 0.10270968290449511
+    },
+    {
+      "horizon": 3.0,
+      "domain": "dense_stop_go",
+      "mean_std": 0.35001118108731655
+    },
+    {
+      "horizon": 3.0,
+      "domain": "sensor_noise",
+      "mean_std": 1.071348599536293
+    }
+  ],
+  "shift_monitor": [
+    {
+      "horizon": 1.0,
+      "domain": "nominal",
+      "threshold": 0.025128054194845272,
+      "flag_rate": 0.06166881166881167,
+      "cqr_coverage_unflagged": 0.8959881129271917,
+      "cqr_coverage_flagged": 0.8121739130434783,
+      "auroc_vs_nominal": null
+    },
+    {
+      "horizon": 1.0,
+      "domain": "dense_stop_go",
+      "threshold": 0.025128054194845272,
+      "flag_rate": 0.927027027027027,
+      "cqr_coverage_unflagged": 0.5970017636684304,
+      "cqr_coverage_flagged": 0.5172844648063307,
+      "auroc_vs_nominal": 0.9788848556223074
+    },
+    {
+      "horizon": 1.0,
+      "domain": "sensor_noise",
+      "threshold": 0.025128054194845272,
+      "flag_rate": 0.9985199485199485,
+      "cqr_coverage_unflagged": 0.17391304347826086,
+      "cqr_coverage_flagged": 0.17915834246310497,
+      "auroc_vs_nominal": 0.9994379169572218
+    },
+    {
+      "horizon": 2.0,
+      "domain": "nominal",
+      "threshold": 0.09808905861315606,
+      "flag_rate": 0.06477906477906478,
+      "cqr_coverage_unflagged": 0.8974770642201835,
+      "cqr_coverage_flagged": 0.8211920529801324,
+      "auroc_vs_nominal": null
+    },
+    {
+      "horizon": 2.0,
+      "domain": "dense_stop_go",
+      "threshold": 0.09808905861315606,
+      "flag_rate": 0.801930501930502,
+      "cqr_coverage_unflagged": 0.5129954515919428,
+      "cqr_coverage_flagged": 0.4832290162092762,
+      "auroc_vs_nominal": 0.946309312622054
+    },
+    {
+      "horizon": 2.0,
+      "domain": "sensor_noise",
+      "threshold": 0.09808905861315606,
+      "flag_rate": 0.9965894465894466,
+      "cqr_coverage_unflagged": 0.39622641509433965,
+      "cqr_coverage_flagged": 0.36068961064118293,
+      "auroc_vs_nominal": 0.9987815449205413
+    },
+    {
+      "horizon": 3.0,
+      "domain": "nominal",
+      "threshold": 0.19645871584820257,
+      "flag_rate": 0.05694980694980695,
+      "cqr_coverage_unflagged": 0.8909359717957466,
+      "cqr_coverage_flagged": 0.815442561205273,
+      "auroc_vs_nominal": null
+    },
+    {
+      "horizon": 3.0,
+      "domain": "dense_stop_go",
+      "threshold": 0.19645871584820257,
+      "flag_rate": 0.8223938223938224,
+      "cqr_coverage_unflagged": 0.5065217391304347,
+      "cqr_coverage_flagged": 0.44640062597809077,
+      "auroc_vs_nominal": 0.9556874580040604
+    },
+    {
+      "horizon": 3.0,
+      "domain": "sensor_noise",
+      "threshold": 0.19645871584820257,
+      "flag_rate": 0.9948519948519948,
+      "cqr_coverage_unflagged": 0.4625,
+      "cqr_coverage_flagged": 0.5171410090556274,
+      "auroc_vs_nominal": 0.9982786495817386
+    }
+  ]
+}
